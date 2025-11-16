@@ -1,4 +1,4 @@
-# Mastering the VS Code Google Colab Extension: Tutorial Code
+# Google Colab in VS Code: A Deep Dive into the New Extension
 
 ![VS Code with Colab](screenshots/colab_in_vs_code.png)
 
