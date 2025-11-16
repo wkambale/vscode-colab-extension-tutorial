@@ -1,12 +1,12 @@
 # Mastering the VS Code Google Colab Extension: Tutorial Code
 
-![VS Code with Colab](https://i.imgur.com/your-placeholder-image.png) <!-- Placeholder for a banner image -->
+![VS Code with Colab](screenshots/colab_in_vs_code.png)
 
-This repository contains the official source code and Jupyter notebooks for the "From Local to Cloud: A Developer's Guide to Mastering the VS Code Colab Extension" tutorial.
+This repository contains the official source code and Jupyter notebooks for the "Google Colab in VS Code: A Deep Dive into the New Extension" tutorial.
 
 Here, you'll find practical, hands-on examples that demonstrate how to leverage Google Colab's powerful GPU runtimes directly within your local Visual Studio Code environment.
 
-## 🚀 Getting Started
+## Getting Started
 
 To use these notebooks, you will need to set up the Google Colab extension in VS Code.
 
@@ -36,9 +36,7 @@ To use these notebooks, you will need to set up the Google Colab extension in VS
 5.  **Run the Cells**:
     You can now run the cells in each notebook sequentially to see the results.
 
----
-
-##  notebooks
+## Notebooks
 
 This repository includes two tutorial notebooks:
 
@@ -58,11 +56,9 @@ This notebook walks you through the process of generating AI art using the **Sta
 - Loading a pre-trained text-to-image model onto a Colab GPU.
 - Generating and displaying a high-quality image from a text prompt directly in VS Code.
 
----
+## Learn More
 
-## 💡 Learn More
-
-For a full explanation of this code and a step-by-step guide, please refer to the full tutorial article [**[Link to your article here]**].
+For a full explanation of this code and a step-by-step guide, please refer to the full tutorial article [**[here]**].
 
 ## Contributing
 
