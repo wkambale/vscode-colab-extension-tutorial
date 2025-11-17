@@ -58,7 +58,7 @@ This notebook walks you through the process of generating AI art using the **Sta
 
 ## Learn More
 
-For a full explanation of this code and a step-by-step guide, please refer to the full tutorial article [**[here]**].
+For a full explanation of this code and a step-by-step guide, please refer to the full tutorial article [here](https://kambale.dev/google-colab-in-vs-code-a-deep-dive-into-the-new-extension).
 
 ## Contributing
 
